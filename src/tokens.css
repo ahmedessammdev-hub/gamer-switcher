@@ -1,0 +1,80 @@
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper: oklch(13.2% 0.022 258);
+  --color-paper-2: oklch(16.4% 0.022 258);
+  --color-paper-3: oklch(20.4% 0.024 258);
+  --color-ink: oklch(93.5% 0.012 85);
+  --color-ink-2: oklch(83% 0.014 255);
+  --color-muted: oklch(68% 0.02 255);
+  --color-rule: oklch(27% 0.02 258);
+  --color-rule-2: oklch(22% 0.018 258);
+  --color-accent: oklch(82% 0.095 68);
+  --color-accent-soft: oklch(24% 0.04 68);
+  --color-accent-ink: oklch(18% 0.03 62);
+  --color-focus: oklch(82% 0.095 68);
+  --color-ok: oklch(76% 0.12 155);
+  --color-ok-soft: oklch(22% 0.045 155);
+  --color-warn: oklch(80% 0.11 75);
+  --color-warn-soft: oklch(24% 0.045 75);
+  --color-danger: oklch(70% 0.15 24);
+  --color-danger-soft: oklch(23% 0.055 24);
+  --font-display: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+[data-theme="midnight"] {
+  color-scheme: dark;
+  --color-paper: oklch(9.5% 0.018 258);
+  --color-paper-2: oklch(12.8% 0.018 258);
+  --color-paper-3: oklch(16.5% 0.02 258);
+  --color-rule: oklch(22% 0.018 258);
+  --color-rule-2: oklch(18% 0.016 258);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --color-paper: oklch(98.2% 0.008 82);
+  --color-paper-2: oklch(95.8% 0.011 82);
+  --color-paper-3: oklch(92.3% 0.014 82);
+  --color-ink: oklch(18% 0.006 80);
+  --color-ink-2: oklch(30% 0.008 80);
+  --color-muted: oklch(47% 0.012 80);
+  --color-rule: oklch(87.5% 0.011 82);
+  --color-rule-2: oklch(92% 0.009 82);
+  --color-accent: oklch(44% 0.075 190);
+  --color-accent-soft: oklch(91% 0.028 190);
+  --color-accent-ink: oklch(98% 0.006 85);
+  --color-focus: oklch(52% 0.09 190);
+  --color-ok: oklch(42% 0.11 155);
+  --color-ok-soft: oklch(92% 0.03 155);
+  --color-warn: oklch(48% 0.11 72);
+  --color-warn-soft: oklch(93% 0.035 75);
+  --color-danger: oklch(48% 0.16 24);
+  --color-danger-soft: oklch(93% 0.035 24);
+}
+
+@theme inline {
+  --color-paper: var(--color-paper);
+  --color-paper-2: var(--color-paper-2);
+  --color-paper-3: var(--color-paper-3);
+  --color-ink: var(--color-ink);
+  --color-ink-2: var(--color-ink-2);
+  --color-muted: var(--color-muted);
+  --color-rule: var(--color-rule);
+  --color-rule-2: var(--color-rule-2);
+  --color-accent: var(--color-accent);
+  --color-accent-soft: var(--color-accent-soft);
+  --color-accent-ink: var(--color-accent-ink);
+  --color-focus: var(--color-focus);
+  --color-ok: var(--color-ok);
+  --color-ok-soft: var(--color-ok-soft);
+  --color-warn: var(--color-warn);
+  --color-warn-soft: var(--color-warn-soft);
+  --color-danger: var(--color-danger);
+  --color-danger-soft: var(--color-danger-soft);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}

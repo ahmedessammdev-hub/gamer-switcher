@@ -1,0 +1,71 @@
+export type AppLanguage = "en" | "ar";
+
+const EN = {
+  overview: "Overview",
+  gamesHub: "Games hub",
+  storage: "Storage",
+  launchers: "Launchers",
+  settingsBackup: "Settings and backup",
+  lockVault: "Lock vault",
+  syncSteam: "Sync Steam",
+  sync: "Sync",
+  browseGames: "Browse games",
+  importList: "Import list",
+  addAccount: "Add account",
+  all: "All",
+  ready: "Ready",
+  pendingLogin: "Pending login",
+  switchAccount: "Switch account",
+  relaunch: "Re-launch",
+  signInFirstTime: "Sign in (1st time)",
+  installedOnly: "Installed only",
+  queue: "Queue",
+  refresh: "Refresh",
+  unlockTitle: "Vault locked",
+  unlockSubtitle: "Enter your PIN code to access accounts, passwords, and 2FA codes.",
+  unlockButton: "Unlock vault",
+  wrongPin: "Incorrect vault PIN. Try again.",
+  languageLabel: "العربية",
+  mostPlayed: "Most played games",
+  recentSwitches: "Recent switches",
+  activeProfile: "Active profile",
+  drivesAvailability: "Storage drives availability",
+} as const;
+
+const AR: Record<keyof typeof EN, string> = {
+  overview: "الرئيسية",
+  gamesHub: "مكتبة الألعاب",
+  storage: "المساحة والأقراص",
+  launchers: "المنصات",
+  settingsBackup: "الإعدادات والنسخ الاحتياطي",
+  lockVault: "قفل الخزنة",
+  syncSteam: "مزامنة Steam",
+  sync: "مزامنة",
+  browseGames: "تصفح الألعاب",
+  importList: "استيراد قائمة",
+  addAccount: "إضافة حساب",
+  all: "الكل",
+  ready: "جاهز",
+  pendingLogin: "بانتظار أول دخول",
+  switchAccount: "تبديل الحساب",
+  relaunch: "إعادة التشغيل",
+  signInFirstTime: "دخول لأول مرة",
+  installedOnly: "المثبتة فقط",
+  queue: "قائمة التنزيل",
+  refresh: "تحديث",
+  unlockTitle: "الخزنة مقفولة",
+  unlockSubtitle: "أدخل رمز الـ PIN للوصول إلى الحسابات وكلمات المرور وأكواد الحماية.",
+  unlockButton: "فتح الخزنة",
+  wrongPin: "رمز الـ PIN غير صحيح. حاول مرة أخرى.",
+  languageLabel: "English",
+  mostPlayed: "أكثر الألعاب لعباً",
+  recentSwitches: "آخر الحسابات المستخدمة",
+  activeProfile: "الحساب النشط الآن",
+  drivesAvailability: "مساحة الأقراص المتاحة",
+};
+
+export type TranslationKey = keyof typeof EN;
+
+export function t(lang: AppLanguage | undefined, key: TranslationKey): string {
+  return lang === "ar" ? AR[key] : EN[key];
+}

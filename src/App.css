@@ -1,0 +1,42 @@
+/* Hallmark · shape: app screen · genre: atmospheric · theme: ribbon (dealt 3/3, seed desktop-multi-launcher-game-library-9a4b·85dce02b·2026-12-03·r0) · ribbon: two-in-the-morning · v2.0.0 */
+/* critique: replaced stock zinc/indigo palette, transition-all, backdrop-blur glass, and tracked uppercase labels with Ribbon machined surfaces and Games Hub */
+
+@import "tailwindcss";
+@import "./tokens.css";
+
+html,
+body {
+  overflow-x: clip;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  caret-color: var(--color-accent);
+  scrollbar-color: var(--color-rule) var(--color-paper);
+}
+
+::selection {
+  background-color: var(--color-accent-soft);
+  color: var(--color-ink);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
