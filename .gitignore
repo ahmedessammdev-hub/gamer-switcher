@@ -1,0 +1,26 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+*.local
+.env*
+
+# Rust / Tauri Build Artifacts
+src-tauri/target/
+src-tauri/.cargo/
+src-tauri/gen/
+
+# Tooling Caches
+.hallmark/
+
+# Release Installers, Executables & User Secrets
+*.msi
+*.exe
+*.gsw
+.vault.key
+accounts*.json
+accounts*.txt
+*.maFile
+
+# OS Junk
+.DS_Store
+Thumbs.db
